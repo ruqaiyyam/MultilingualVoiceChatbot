@@ -1,6 +1,28 @@
+# Environment variables (NEVER commit this!)
 .env
-.mp3
-.wav
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
 venv/
+venv311/
 env/
-emergency_bot/
+ENV/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+temp.wav
+response.mp3
+*.log
